@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indian Emergency Numbers: Your Lifeline in Crisis</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fc;
+        }
+        .card {
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-2px);
+        }
+        .emergency-number {
+            font-size: 2.5rem;
+            line-height: 1;
+        }
+        .section-icon {
+            color: #ef4444; /* Tailwind red-500 */
+        }
+        /* Modal Backdrop */
+        .modal-backdrop {
+            background-color: rgba(0, 0, 0, 0.6);
+            backdrop-filter: blur(2px);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header & Intro -->
+    <header class="bg-red-600 text-white py-12">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight mb-2">
+                Indian Emergency Numbers: Your Lifeline in Crisis
+            </h1>
+            <p class="text-xl font-medium opacity-90">
+                When emergencies strike, every second counts. Knowing the right numbers to dial can be the difference between life and death.
+            </p>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 py-12">
+
+        <!-- Unified Emergency Number: 112 -->
+        <section class="mb-12 p-8 bg-white rounded-xl card border-t-4 border-red-600">
+            <h2 class="text-3xl font-bold mb-4 flex items-center text-red-600">
+                <span class="mr-3 text-5xl">🚨</span> The Unified Emergency Number: <span class="emergency-number ml-3">112</span>
+            </h2>
+            <p class="text-lg mb-4">
+                Launched by the Government of India as a revolutionary single number for all emergencies. This unified system connects you instantly to police, ambulance, fire, and disaster management services.
+            </p>
+
+            <h3 class="text-2xl font-semibold mt-6 mb-3 text-gray-800">Why 112? The Global Standard</h3>
+            <ul class="space-y-3 text-gray-700 list-none pl-0">
+                <li class="flex items-start">
+                    <span class="text-red-600 mr-2 text-xl font-bold">•</span>
+                    <strong class="font-semibold">One Number, Complete Protection:</strong> Accessible via phone call, SMS, and email. Works with the dedicated **'112 India' mobile app** and is compatible with panic button technology.
+                </li>
+                <li class="flex items-start">
+                    <span class="text-red-600 mr-2 text-xl font-bold">•</span>
+                    <strong class="font-semibold">International Recognition:</strong> 112 is recognised globally across Europe, parts of Asia, and numerous other countries.
+                </li>
+                <li class="flex items-start">
+                    <span class="text-red-600 mr-2 text-xl font-bold">•</span>
+                    <strong class="font-semibold">Built-in Technology:</strong> Mobile phones sold in India since 2017 feature a mandatory panic button that automatically dials **112** during emergencies.
+                </li>
+            </ul>
+
+            <h3 class="text-2xl font-semibold mt-8 mb-3 text-gray-800">How to Use 112 Effectively</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-sm">
+                <div class="bg-red-50 p-4 rounded-lg">
+                    <strong class="font-bold text-red-700">1. Dial from Any Device:</strong> Works from any phone, even without network coverage or SIM card. Emergency calls receive priority routing.
+                </div>
+                <div class="bg-red-50 p-4 rounded-lg">
+                    <strong class="font-bold text-red-700">2. Communicate Clearly:</strong> Speak in your regional language, English, or Hindi. Operators are trained in multiple languages.
+                </div>
+                <div class="bg-red-50 p-4 rounded-lg">
+                    <strong class="font-bold text-red-700">3. Provide Precise Location:</strong> Share clear landmarks, addresses, or GPS coordinates.
+                </div>
+                <div class="bg-red-50 p-4 rounded-lg">
+                    <strong class="font-bold text-red-700">4. Stay Connected:</strong> Remain on the line until help arrives or the operator instructs you to disconnect.
+                </div>
+            </div>
+        </section>
+
+        <!-- Dedicated Emergency Services -->
+        <section class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-12">
+
+            <!-- Police -->
+            <div class="bg-white p-6 rounded-xl card border-l-4 border-blue-500">
+                <h3 class="text-2xl font-bold mb-3 text-blue-700">Police Emergency</h3>
+                <p class="emergency-number text-blue-600 mb-3">112 or 100</p>
+                <p class="text-gray-700 mb-4">
+                    Report crimes, threats, suspicious activity, or any situation requiring immediate police intervention.
+                </p>
+                <ul class="text-sm space-y-2 text-gray-600">
+                    <li class="flex items-center"><span class="text-blue-500 mr-2">✓</span> **Smart Routing:** 112 redirects calls to the nearest local police station.</li>
+                    <li class="flex items-center"><span class="text-blue-500 mr-2">✓</span> **Coverage:** 24/7 Nationwide Coverage across all regions.</li>
+                </ul>
+            </div>
+
+            <!-- Fire Brigade -->
+            <div class="bg-white p-6 rounded-xl card border-l-4 border-yellow-500">
+                <h3 class="text-2xl font-bold mb-3 text-yellow-700">Fire Brigade</h3>
+                <p class="emergency-number text-yellow-600 mb-3">101</p>
+                <p class="text-gray-700 mb-4">
+                    For fire emergencies, explosions, gas leaks, and complex rescue operations (building collapses, trapped individuals).
+                </p>
+                <ul class="text-sm space-y-2 text-gray-600">
+                    <li class="flex items-center"><span class="text-yellow-500 mr-2">✓</span> **Fire Emergencies:** Building, forest, or electrical fires.</li>
+                    <li class="flex items-center"><span class="text-yellow-500 mr-2">✓</span> **Rescue:** High-rise emergencies and complex rescue situations.</li>
+                </ul>
+            </div>
+
+            <!-- Ambulance -->
+            <div class="bg-white p-6 rounded-xl card border-l-4 border-green-500">
+                <h3 class="text-2xl font-bold mb-3 text-green-700">Ambulance Services</h3>
+                <p class="emergency-number text-green-600 mb-3">102 or 108</p>
+                <p class="text-gray-700 mb-4">
+                    Medical emergencies. 112 also connects directly to ambulance services.
+                </p>
+                <ul class="text-sm space-y-2 text-gray-600">
+                    <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> **102:** Maternal & Child Care (free ambulance service).</li>
+                    <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> **108:** General Medical Emergencies (accidents, heart attacks, critical injuries).</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Specialised Helplines -->
+        <section class="mb-12">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 border-b pb-2">Specialised Helplines You Should Know</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+
+                <div class="bg-red-50 p-4 rounded-lg card">
+                    <div class="text-2xl font-bold text-red-600">1091</div>
+                    <p class="font-semibold text-gray-800">Women's Helpline</p>
+                    <p class="text-sm text-gray-600">24/7 support for harassment, domestic violence, or when feeling unsafe.</p>
+                </div>
+                <div class="bg-red-50 p-4 rounded-lg card">
+                    <div class="text-2xl font-bold text-red-600">1098</div>
+                    <p class="font-semibold text-gray-800">Child Helpline</p>
+                    <p class="text-sm text-gray-600">Dedicated support for child abuse, trafficking, missing children, or distress.</p>
+                </div>
+                <div class="bg-red-50 p-4 rounded-lg card">
+                    <div class="text-2xl font-bold text-red-600">1078</div>
+                    <p class="font-semibold text-gray-800">Disaster Management</p>
+                    <p class="text-sm text-gray-600">Emergency response for floods, earthquakes, cyclones, and all natural calamities.</p>
+                </div>
+                <div class="bg-red-50 p-4 rounded-lg card">
+                    <div class="text-2xl font-bold text-red-600">1930</div>
+                    <p class="font-semibold text-gray-800">Cyber Crime Helpline</p>
+                    <p class="text-sm text-gray-600">Report online fraud, hacking, identity theft, financial scams, and digital crimes.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Safety Procedures -->
+        <section class="mb-12">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 border-b pb-2">Gas & Electrical Emergency Safety</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Gas Leak -->
+                <div class="bg-white p-6 rounded-xl card border-r-4 border-gray-400">
+                    <h3 class="text-2xl font-bold mb-3 text-gray-700">Gas Leakage Emergency</h3>
+                    <p class="text-sm font-semibold text-red-500 mb-4">Contact: 112 or Local Gas Provider</p>
+                    <ul class="space-y-3 text-gray-700">
+                        <li class="flex items-start">
+                            <span class="text-red-500 mr-2 text-xl font-bold">✗</span>
+                            <strong class="text-red-600">Do NOT operate electrical switches:</strong> Avoid creating sparks.
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2 text-xl font-bold">✓</span>
+                            <strong>Open windows and doors:</strong> Ventilate the area immediately.
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-red-500 mr-2 text-xl font-bold">✗</span>
+                            <strong>Do NOT turn gas back on</strong> until the escape has been repaired.
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2 text-xl font-bold">✓</span>
+                            <strong>Evacuate immediately:</strong> Leave the premises and ensure others do the same.
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2 text-xl font-bold">✓</span>
+                            <strong>Call from a safe distance:</strong> Once outside, call emergency numbers.
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Electrical -->
+                <div class="bg-white p-6 rounded-xl card border-r-4 border-gray-400">
+                    <h3 class="text-2xl font-bold mb-3 text-gray-700">Electrical Emergency</h3>
+                    <p class="text-sm font-semibold text-red-500 mb-4">Contact: 112 or Local Electricity Provider</p>
+                    <ul class="space-y-3 text-gray-700">
+                        <li class="flex items-start">
+                            <span class="text-red-500 mr-2 text-xl font-bold">✗</span>
+                            <strong class="text-red-600">Do NOT touch exposed wires:</strong> Assume all wires are live and dangerous.
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2 text-xl font-bold">✓</span>
+                            <strong>Turn off main power:</strong> If safe, switch off the main circuit breaker.
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-red-500 mr-2 text-xl font-bold">✗</span>
+                            <strong>Keep away from water:</strong> Never attempt electrical repairs in damp conditions.
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2 text-xl font-bold">✓</span>
+                            <strong>Call emergency services:</strong> Report the emergency from a safe location.
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-red-500 mr-2 text-xl font-bold">✗</span>
+                            <strong>Do NOT attempt repairs</strong> unless you are a qualified professional.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer Call to Action -->
+        <footer class="text-center py-8 bg-red-100 rounded-xl">
+            <h3 class="text-2xl font-bold text-red-700 mb-3">Stay Safe: Save These Numbers Now</h3>
+            <p class="text-lg text-gray-700 mb-6">
+                In any emergency, quick action saves lives! Programme these numbers into your phone and share with family members. Being prepared today protects everyone tomorrow.
+            </p>
+        </footer>
+
+    </main>
+
+    <!-- Modal for Viewing PPT Content -->
+ <div style="text-align:center; margin:25px;">
+    <a href="https://docs.google.com/presentation/d/19cVbBUjUOOgYowkCBm5ahaVdqfi8fiLz/edit?usp=drivesdk&ouid=108892667938677308511&rtpof=true&sd=true"
+       target="_blank"
+       style="
+         background-color:#2c6e49;
+         color:#fff;
+         padding:12px 28px;
+         border-radius:8px;
+         text-decoration:none;
+         font-weight:bold;
+         font-size:16px;
+         display:inline-block;
+         transition:background 0.3s ease;">
+      📄 View PDF
+    </a>
+  </div>
+
+    <script>
+        // JavaScript functions for the modal
+        const pptModal = document.getElementById('pptModal');
+
+        function viewPpt() {
+            pptModal.classList.remove('hidden');
+        }
+
+        function closeModal() {
+            pptModal.classList.add('hidden');
+        }
+
+        // Close modal when clicking outside
+        pptModal.addEventListener('click', (event) => {
+            if (event.target === pptModal) {
+                closeModal();
+            }
+        });
+    </script>
+</body>
+</html>
